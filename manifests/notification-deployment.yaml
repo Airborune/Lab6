@@ -15,7 +15,7 @@ spec:
       containers:
         - name: notification-service
           image: notification-service:lab4
-          imagePullPolicy: Never
+          imagePullPolicy: IfNotPresent
           env:
             - name: REDIS_HOST
               value: "redis"
